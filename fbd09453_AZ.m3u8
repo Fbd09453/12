@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:0,ATV AZ
 #EXTGRP:unsorted
-https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+https://operativmm.az/tvs/atv/stream/index.m3u8
 #EXTINF:0,ARB TV AZ HD
 #EXTGRP:unsorted
 https://operativmm.az/tvs/arb/stream5/index.m3u8
@@ -10,7 +10,7 @@ https://operativmm.az/tvs/arb/stream5/index.m3u8
 https://operativmm.az/tvs/xezer/stream/index.m3u8
 #EXTINF:0,Space TV AZ
 #EXTGRP:unsorted
-https://helga.iptv2022.com/sh/spacetv_az/index.m3u8
+https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:0,Ictimai TV AZ HD
 #EXTGRP:unsorted
 https://live.itv.az/itv.m3u8#EXTGRP:unsorted
